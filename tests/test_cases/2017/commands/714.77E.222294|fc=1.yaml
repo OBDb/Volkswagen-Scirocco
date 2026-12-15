@@ -7,5 +7,5 @@ test_cases:
     SCIROCCO_DTE: 255
   response: 77E0562229400FF
 - expected_values:
-    SCIROCCO_DTE: 329
-  response: '77E056222940149'
+    SCIROCCO_DTE: 266
+  response: 77E05622294010A
